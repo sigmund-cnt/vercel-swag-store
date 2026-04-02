@@ -1,6 +1,7 @@
 {
   "name": "vercel-swag-store",
   "version": "0.1.0",
+  "author": "Sigmund Burgos <sigmund.burgos@codeandtheory.com>",
   "private": true,
   "scripts": {
     "dev": "next dev",
